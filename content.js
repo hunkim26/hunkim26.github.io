@@ -99,13 +99,15 @@ window.PORTFOLIO = {
         en: "Temporal Changes in Urban Stream Proximity Benefits: A Hedonic Analysis of Seoho Stream"
       },
       authors: { ko: "김경훈, 이호용, 김수전", en: "Kyunghun Kim, Hoyong Lee, Soojun Kim" },
-      detail:  { ko: "게재 확정 · 2026년 4호(11월호) 게재 예정", en: "Accepted · to appear in Issue 4 (November 2026)" },
+      detail:  "Vol.28 No.4, pp. 354–365",
       summary: {
-        ko: "주저자 논문. 수원 서호천 생태하천 복원사업 전후의 아파트 실거래 자료에 헤도닉 가격모형을 적용해, 하천 접근성 편익이 시간에 따라 어떻게 달라지는지 분석.",
-        en: "First-authored. Applies hedonic price models to apartment sales before and after the Seoho Stream restoration in Suwon to track how stream proximity benefits change over time."
+        ko: "주저자 논문. 수원 서호천 복원사업 구간에 헤도닉 가격모형을 적용한 결과, 하천 접근성 편익은 복원이 완공된 2015년에 100m당 세대당 약 1,281만 원으로 가장 컸고 이후 등락하며 대체로 줄어듦.",
+        en: "First-authored. Hedonic models around Seoho Stream show the proximity benefit peaked at about KRW 12.81 million per household per 100 m in 2015, the completion year, then fluctuated and generally declined."
       },
-      tags: ["river", "valuation"]
-      /* 학회지에 실리면 추가: url: "논문 링크", doi: "10.xxxx/...", pdf: "materials/파일.pdf" */
+      tags: ["river", "valuation"],
+      doi: "10.17663/JWR.2026.28.4.354",
+      url: "https://doi.org/10.17663/JWR.2026.28.4.354",
+      pdf: "materials/2026-11_jwr-seoho-hedonic.pdf"
     },
 
     /* 특허 */
