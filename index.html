@@ -407,8 +407,9 @@ footer{padding-block:40px;color:var(--muted);font:400 12px/1.5 var(--mono);borde
 
     // stats
     var cnt={}; works.forEach(function(w){cnt[w.type]=(cnt[w.type]||0)+1});
-    var stats = TYPES.filter(function(k){return cnt[k]}).map(function(k){
-      return '<button data-jump="'+k+'"><b>'+cnt[k]+'</b>'+u.typePl[k]+'</button>'; });
+    var pub={}; works.forEach(function(w){ if(!w.status) pub[w.type]=(pub[w.type]||0)+1; });
+    var stats = TYPES.filter(function(k){return pub[k]}).map(function(k){
+      return '<button data-jump="'+k+'"><b>'+pub[k]+'</b>'+u.typePl[k]+'</button>'; });
     if((P.refArticles||[]).length) stats.push('<button data-go2="ref"><b>'+P.refArticles.length+'</b>'+u.h_ref+'</button>');
     if((P.awards||[]).length) stats.push('<button data-go2="awards"><b>'+P.awards.length+'</b>'+u.awards+'</button>');
     $("stats").innerHTML = stats.join("");

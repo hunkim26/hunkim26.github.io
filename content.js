@@ -52,6 +52,7 @@ window.PORTFOLIO = {
   /* ── 게재처: 학술지, 학회, 언론사 ───────────────────────── */
   venues: [
     { id: "localstudies", name: { ko: "Local Studies (인천학회)", en: "Local Studies (Incheon Studies Association)" }, url: "https://www.doi.org/10.23338/LOCALSTUDIES.2025.9.1.10" },
+    { id: "ecolind",  name: { ko: "Ecological Indicators", en: "Ecological Indicators" }, url: "https://www.sciencedirect.com/journal/ecological-indicators" },
     { id: "jwr",      name: { ko: "한국습지학회지", en: "Journal of Wetlands Research" }, url: "" },
     { id: "kipo",     name: { ko: "특허청 (국내특허)", en: "Korean Intellectual Property Office" }, url: "https://www.kipo.go.kr" },
     { id: "kwra",     name: { ko: "한국수자원학회 학술발표회",       en: "KWRA Annual Conference" }, url: "https://www.kwra.or.kr" },
@@ -108,6 +109,18 @@ window.PORTFOLIO = {
       doi: "10.17663/JWR.2026.28.4.354",
       url: "https://doi.org/10.17663/JWR.2026.28.4.354",
       pdf: "materials/2026-11_jwr-seoho-hedonic.pdf"
+    },
+
+    /* 심사 중 논문: status 를 지우고 detail·doi·url 을 채우면 게재 논문으로 바뀝니다 */
+    {
+      type: "paper", status: "review", date: "2026-11-22", venue: "ecolind", lang: "en",
+      title: {
+        ko: "Cluster-Based Classification for Algal Bloom Management in the Nakdong River Basin, South Korea",
+        en: "Cluster-Based Classification for Algal Bloom Management in the Nakdong River Basin, South Korea"
+      },
+      authors: { ko: "김경훈, 이호용, 이승민, 한윤진, 한희찬, 김수전", en: "Kyunghun Kim, Hoyong Lee, Seungmin Lee, Yun Jin Han, Heechan Han, Soojun Kim" },
+      detail:  { ko: "심사 중 (Under review) · 2026.11 투고 · 주저자", en: "Under review · submitted November 2026 · first author" },
+      tags: ["waterquality"]
     },
 
     /* 특허 */
