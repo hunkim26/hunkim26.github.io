@@ -584,6 +584,9 @@ window.PORTFOLIO = {
 
   /* ── 경력 ─────────────────────────────────────────────── */
   career: [
+    { start: "2024-08", end: "2026-01",
+      role: { ko: "학부연구생", en: "Undergraduate Research Assistant" },
+      org:  { ko: "인하대학교 사회인프라공학과 김수전 교수 연구실", en: "Prof. Soojun Kim's Lab, Dept. of Civil Engineering, Inha University" } },
     { start: "2024-04", end: "2024-12",
       role: { ko: "습지 SNS 기자단", en: "Wetland SNS Reporter" },
       org:  { ko: "국립생태원", en: "National Institute of Ecology" },   /* 기관명을 누르면 위촉장 PDF가 열림 */
