@@ -513,6 +513,17 @@ window.PORTFOLIO = {
   /* ── 수상 ──────────────────────────────────────────────
      pdf : 상장 스캔 파일. awards 폴더에 넣고 "awards/파일이름.pdf" 로 적기 */
   awards: [
+    { date: "2025-12-16", title: { ko: "장려상", en: "Encouragement Award" },
+      org:  { ko: "인하대학교 정석학술정보관 · 2025학년도 2학기 연구동향분석 포스터 경진대회", en: "Inha University Jungseok Memorial Library · Research Trend Analysis Poster Competition (Fall 2025)" },
+      note: { ko: "「SciVal 기반 재난 연구 및 방법론 동향 분석」", en: "“Disaster Research and Methodology Trends Based on SciVal”" },
+      pdf:  "awards/2025-12_inha-poster-encouragement.pdf" },
+    { date: "2024-10", title: { ko: "우수상", en: "Excellence Award" },   /* 「확인 필요」 수상 월 */
+      org:  { ko: "서울특별시 · 기후행동 여가생활 스토리 공모전", en: "Seoul Metropolitan Government · Climate Action Leisure Story Contest" },
+      note: { ko: "대학생신재생에너지기자단 팀 수상 (대표자)", en: "Team award as the Student Renewable Energy Reporters (team representative)" } },
+    { date: "2024-05-03", title: { ko: "대상 (환경부장관상)", en: "Grand Prize (Minister of Environment Award)" },
+      org:  { ko: "환경부 · ESG Youth Forum 주최 「2024 생물다양성과 TNFD 아이디어 공모전」", en: "Ministry of Environment · 2024 Biodiversity & TNFD Idea Contest (hosted by ESG Youth Forum)" },
+      note: { ko: "김경훈·변지원 공동 수상", en: "Joint award with Jiwon Byun" },
+      pdf:  "awards/2024-05_moe-tnfd-grand-prize.pdf" },
     { date: "2026-09-17", title: { ko: "우수발표논문상", en: "Best Presentation Award" },
       org:  { ko: "(사)한국공학교육학회 · 2026 공학교육학술대회", en: "Korean Society for Engineering Education · 2026 Conference" },
       note: { ko: "「가뭄지수 간 시차 상관분석을 통한 가뭄 전파 지연시간 평가」 공동저자", en: "Co-author, drought propagation lag time study" },
@@ -573,6 +584,10 @@ window.PORTFOLIO = {
 
   /* ── 경력 ─────────────────────────────────────────────── */
   career: [
+    { start: "2024-04", end: "2024-12",
+      role: { ko: "습지 SNS 기자단", en: "Wetland SNS Reporter" },
+      org:  { ko: "국립생태원", en: "National Institute of Ecology" },   /* 기관명을 누르면 위촉장 PDF가 열림 */
+      url:  "docs/2024-04_nie-wetland-sns-reporter.pdf" },
     { start: "2023-02", end: "2026-02",
       role: { ko: "기자 (23기) · 2024 홍보팀장 · 2025 단장", en: "Reporter (Cohort 23) · PR Team Lead 2024 · Head 2025" },
       org:  { ko: "대학생 신재생에너지 기자단 (R.E.F)", en: "National Student Renewable Energy Reporters (R.E.F)" },
